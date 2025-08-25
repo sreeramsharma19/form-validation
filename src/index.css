@@ -1,0 +1,103 @@
+/* Import a modern font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- Base Styles --- */
+.registration-page {
+  font-family: 'Poppins', sans-serif;
+  /* Using a light, subtle gradient background */
+  background-color: #f4f7f6;
+  background-image: linear-gradient(to top, #f4f7f6 0%, #accbee 100%);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- The Form Container (not glass anymore, but a clean card) --- */
+.light-container {
+  background: #ffffff; /* Solid white background */
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1); /* Softer shadow */
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  color: #333; /* Dark text color */
+}
+
+/* --- Form Header --- */
+.form-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.form-header h2 {
+  font-weight: 600;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #1d3557; /* A strong blue for the header */
+}
+
+.form-header p {
+  color: #6c757d; /* Grey for the sub-header */
+  font-weight: 300;
+}
+
+/* --- Form Inputs --- */
+.form-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.form-input {
+  width: 100%;
+  padding: 15px;
+  background: #f8f9fa; /* Light grey background for input */
+  border: 1px solid #ced4da; /* Standard border color */
+  border-radius: 10px;
+  color: #212529; /* Dark text color */
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-input::placeholder {
+  color: #6c757d; /* Grey placeholder text */
+}
+
+.form-input:focus {
+  background: #fff;
+  outline: none;
+  border-color: #80bdff; /* Blue highlight on focus */
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* --- Error Messages --- */
+.form-error {
+  color: #d90429; /* A strong red for errors */
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-top: 6px;
+  text-align: left;
+  padding-left: 5px;
+}
+
+/* --- Submit Button --- */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  filter: brightness(1.1);
+}
